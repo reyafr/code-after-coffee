@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Code After Coffee by Rey</title>
+  <meta name="description" content="Code After Coffee by Rey - Ngoding setelah kopi pertama. Belajar setelah error pertama. Tempat berbagi catatan, eksperimen, dan project tentang software development, AI, dan teknologi.">
+  <meta name="keywords" content="Rey, Code After Coffee, software development, programming, AI, machine learning, coding blog, tech notes, Indonesia developer">
+  <meta property="og:title" content="Code After Coffee by Rey">
+  <meta property="og:description" content="Code After Coffee by Rey - Ngoding setelah kopi pertama. Belajar setelah error pertama. Tempat berbagi catatan, eksperimen, dan project tentang software development, AI, dan teknologi.">
+  <meta property="og:image" content="assets/images/og-image.jpg">
+  <meta property="og:url" content="https://codeaftercoffee.dev">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://codeaftercoffee.dev">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles/main.css">
+  <link rel="stylesheet" href="styles/components.css">
+  <link rel="stylesheet" href="styles/sections.css">
+</head>
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <header class="site-header">
+    <nav class="nav" aria-label="Main navigation">
+      <div class="nav__container">
+
+        <!-- Logo / Name -->
+        <a href="#hero" class="nav__logo" aria-label="Go to top">
+          Code After Coffee
+        </a>
+
+        <!-- Desktop nav links -->
+        <ul class="nav__links" id="mobile-menu" role="list">
+          <li><a href="#hero"     class="nav-link" aria-current="page">Home</a></li>
+          <li><a href="#about"    class="nav-link">Journey</a></li>
+          <li><a href="#notes"    class="nav-link">Notes</a></li>
+        </ul>
+
+        <!-- Hamburger button (mobile) -->
+        <button
+          class="hamburger-btn"
+          type="button"
+          aria-label="Toggle mobile menu"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+        >
+          <span class="hamburger-btn__bar"></span>
+          <span class="hamburger-btn__bar"></span>
+          <span class="hamburger-btn__bar"></span>
+        </button>
+
+      </div>
+    </nav>
+  </header>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <main>
+
+    <!-- Hero Section -->
+    <section id="hero" class="section section--hero" aria-labelledby="hero-heading">
+      <div class="hero__container">
+
+        <span class="hero__greeting" aria-hidden="true">☕ Welcome to My Corner</span>
+
+        <h1 id="hero-heading" class="hero__name">
+          Code After Coffee with Rey
+        </h1>
+
+        <p class="hero__tagline">
+          <span class="hero__tagline-accent">Code. Coffee. Conversation.</span>
+        </p>
+
+        <p class="hero__bio">
+          Ngoding setelah kopi pertama. Belajar setelah error pertama.
+        </p>
+
+        <p class="hero__bio">
+          Saya suka membangun software, bereksperimen dengan AI, mengikuti perkembangan teknologi, dan 
+          sesekali membahas market crypto maupun saham sambil menikmati kopi.
+        </p>
+
+        <p class="hero__bio">
+          Tempat ini berisi catatan, eksperimen, project pribadi, dan berbagai hal yang menurut saya menarik untuk 
+          dibagikan.
+        </p>
+
+        <p class="hero__bio">
+          <strong>Let's talk about code, coffee, AI, and the market.</strong>
+        </p>
+
+        <div class="hero__cta">
+          <a href="https://t.me/farey93" class="btn btn--primary" target="_blank" rel="noopener noreferrer">
+            Chat on Telegram
+          </a>
+          <a href="https://www.linkedin.com/in/affandy-rey-248a47114" class="btn btn--secondary" target="_blank" rel="noopener noreferrer">
+            LinkedIn Profile
+          </a>
+          <a href="https://t.me/rey_signal_bot" class="btn btn--ghost" target="_blank" rel="noopener noreferrer">
+            Trade Group
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- About / Skills Section -->
+    <section id="about" class="section section--about" aria-labelledby="about-heading">
+      <div class="section__container">
+
+        <h2 id="about-heading" class="section__title">My Journey</h2>
+
+        <div class="about__grid">
+
+          <!-- Left column: Professional Bio -->
+          <article class="about__bio" aria-label="Professional biography">
+            <p class="about__bio-text">
+              Perjalanan saya dimulai dari rasa penasaran sederhana: bagaimana cara kerja software? 
+              Dari situ, saya mulai belajar coding, bereksperimen dengan berbagai teknologi, dan 
+              akhirnya jatuh cinta dengan dunia Software Engineering dan AI tools.
+            </p>
+            <p class="about__bio-text">
+              Saya percaya bahwa teknologi terbaik lahir dari kombinasi kopi yang pas, rasa ingin tahu yang tinggi, 
+              dan kesediaan untuk terus belajar dari error. Setiap project adalah kesempatan untuk 
+              mengeksplorasi sesuatu yang baru, baik itu algoritma ML yang kompleks atau solusi sederhana 
+              untuk masalah sehari-hari.
+            </p>
+            <p class="about__bio-text">
+              Di sini, saya berbagi catatan perjalanan, eksperimen coding, insights tentang teknologi, 
+              dan sesekali analisis market. Karena menurut saya, belajar itu lebih menyenangkan kalau 
+              dibagikan sambil ngopi.
+            </p>
+          </article>
+
+          <!-- Right column: Skills Grid -->
+          <div class="about__skills" aria-label="Technical skills">
+
+            <!-- Software Engineering & Backend -->
+            <div class="skills__category">
+              <h3 class="skills__category-title">Software Engineering & Backend</h3>
+              <div class="skills__badges">
+                <span class="badge">Java</span>
+                <span class="badge">Spring Boot</span>
+                <span class="badge">Python</span>
+                <span class="badge">FastAPI</span>
+                <span class="badge">Django</span>
+                <span class="badge">PostgreSQL</span>
+                <span class="badge">MongoDB</span>
+              </div>
+            </div>
+
+            <!-- AI Tools & Machine Learning -->
+            <div class="skills__category">
+              <h3 class="skills__category-title">AI Tools & Machine Learning</h3>
+              <div class="skills__badges">
+                <span class="badge">ChatGPT</span>
+                <span class="badge">Claude</span>
+                <span class="badge">GitHub Copilot</span>
+                <span class="badge">PyTorch</span>
+                <span class="badge">TensorFlow</span>
+                <span class="badge">Pandas</span>
+                <span class="badge">NumPy</span>
+              </div>
+            </div>
+
+            <!-- Frontend & DevOps -->
+            <div class="skills__category">
+              <h3 class="skills__category-title">Frontend & DevOps</h3>
+              <div class="skills__badges">
+                <span class="badge">JavaScript</span>
+                <span class="badge">React</span>
+                <span class="badge">HTML5</span>
+                <span class="badge">CSS3</span>
+                <span class="badge">Git</span>
+                <span class="badge">Docker</span>
+                <span class="badge">AWS</span>
+              </div>
+            </div>
+
+          </div><!-- /.about__skills -->
+
+        </div><!-- /.about__grid -->
+
+      </div><!-- /.section__container -->
+    </section>
+
+    <!-- Notes Section -->
+    <section id="notes" class="section section--notes" aria-labelledby="notes-heading">
+      <div class="section__container">
+
+        <h2 id="notes-heading" class="section__title">Notes</h2>
+
+        <div class="notes-grid" aria-label="Notes and articles">
+
+          <!-- Note 1: Coffee & Code -->
+          <article class="note-card">
+            <div class="note-card__body">
+              <h3 class="note-card__title">The Perfect Coffee-to-Code Ratio</h3>
+              <p class="note-card__excerpt">
+                Setelah bertahun-tahun eksperimen, saya menemukan bahwa 1 cangkir kopi = 2 jam coding produktif. 
+                Lebih dari itu, jari mulai gemetar dan bug bertambah.
+              </p>
+              <div class="note-card__meta">
+                <span class="note-card__date">Dec 2024</span>
+                <span class="note-card__tag">Coffee</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Note 2: AI Thoughts -->
+          <article class="note-card">
+            <div class="note-card__body">
+              <h3 class="note-card__title">AI is Not Magic, It's Math</h3>
+              <p class="note-card__excerpt">
+                Catatan tentang mengapa memahami dasar matematika di balik AI itu penting, 
+                dan kenapa "AI akan menggantikan programmer" adalah oversimplifikasi.
+              </p>
+              <div class="note-card__meta">
+                <span class="note-card__date">Nov 2024</span>
+                <span class="note-card__tag">AI</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Note 3: Market Thoughts -->
+          <article class="note-card">
+            <div class="note-card__body">
+              <h3 class="note-card__title">Tech Stocks & Coffee Breaks</h3>
+              <p class="note-card__excerpt">
+                Mengapa saya selalu cek portfolio sambil ngopi pagi, dan bagaimana volatility market 
+                mirip dengan debugging - butuh kesabaran dan strategi.
+              </p>
+              <div class="note-card__meta">
+                <span class="note-card__date">Oct 2024</span>
+                <span class="note-card__tag">Market</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+      </div><!-- /.section__container -->
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <p>Built with ☕, curiosity, and countless lines of code.</p>
+    <p>&copy; <span id="footer-year">2026</span> Affandy Rey & Coffee. All rights reserved.</p>
+  </footer>
+
+  <noscript>
+    <style>
+      .noscript-notice {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        background: #1a1a26;
+        color: #a0a0b8;
+        text-align: center;
+        padding: 0.5rem 1rem;
+        font-size: 0.875rem;
+        border-top: 1px solid #2a2a3a;
+        z-index: 9999;
+      }
+    </style>
+    <div class="noscript-notice" role="status">
+      Some interactive features (smooth scrolling, active navigation) require JavaScript.
+      All main content is still accessible.
+    </div>
+  </noscript>
+
+  <script type="module" src="scripts/main.js"></script>
+  <script type="module" src="scripts/contact.js"></script>
+</body>
+</html>
