@@ -1,0 +1,16 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://your-domain.com/sitemap.xml
+
+# Disallow sensitive files
+Disallow: /.htaccess
+Disallow: /package.json
+Disallow: /package-lock.json
+Disallow: /vitest.config.js
+Disallow: /tests/
+Disallow: /.kiro/
+Disallow: /Dockerfile
+Disallow: /docker-compose.yml
+Disallow: /.dockerignore
